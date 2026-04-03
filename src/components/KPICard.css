@@ -1,0 +1,91 @@
+.kpi-card {
+    background-color: var(--bg-surface);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.kpi-content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.kpi-title {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.kpi-value {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.5px;
+}
+
+.kpi-trend {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+.trend-up {
+    color: var(--success);
+}
+
+.trend-down {
+    color: var(--danger);
+}
+
+.kpi-icon-wrapper {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-primary);
+    color: var(--teal-primary);
+}
+
+.kpi-icon-wrapper svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* Color Variants */
+.kpi-card.teal .kpi-icon-wrapper {
+    background-color: #ccfbf1;
+    color: #0f766e;
+}
+
+.kpi-card.blue .kpi-icon-wrapper {
+    background-color: var(--info-bg);
+    color: var(--info);
+}
+
+.kpi-card.amber .kpi-icon-wrapper {
+    background-color: var(--warning-bg);
+    color: var(--warning);
+}
+
+.kpi-card.rose .kpi-icon-wrapper {
+    background-color: var(--danger-bg);
+    color: var(--danger);
+}

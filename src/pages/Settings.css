@@ -1,0 +1,89 @@
+.settings-page {
+    display: flex;
+    gap: 30px;
+    height: 100%;
+}
+
+.settings-sidebar {
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.settings-tab {
+    text-align: left;
+    padding: 14px 20px;
+    border-radius: var(--radius-md);
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: all var(--transition-fast);
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+}
+
+.settings-tab:hover {
+    border-color: var(--teal-light);
+    color: var(--teal-primary);
+}
+
+.settings-tab.active {
+    background: var(--teal-primary);
+    color: white;
+    border-color: var(--teal-primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.settings-content {
+    flex: 1;
+}
+
+.settings-card {
+    background: var(--bg-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    padding: 30px;
+}
+
+.settings-card h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: var(--teal-dark);
+}
+
+.settings-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.simple-settings-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.simple-settings-table th,
+.simple-settings-table td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.simple-settings-table th {
+    color: var(--text-muted);
+    font-size: 13px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
